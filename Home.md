@@ -1,1 +1,1 @@
-Welcome to the cocos-go wiki!
+Why is there nothing here?
